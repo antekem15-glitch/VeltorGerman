@@ -38,11 +38,18 @@ export default function LegalFooter({ onOpenCookieSettings, onNavigateTeam }: Le
                   <span>{OFFER_BUSINESS.email}</span>
                 </a>
               </li>
-              <li className="flex items-center gap-2 text-xs text-on-dark-muted">
-                <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
-                <span>{OFFER_BUSINESS.phoneDisplay}</span>
+              <li>
+                <a
+                  href={OFFER_BUSINESS.phoneHref}
+                  className="inline-flex min-h-[44px] items-center gap-2 font-semibold text-on-dark underline hover:text-on-dark-muted"
+                >
+                  <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <span>{OFFER_BUSINESS.phoneDisplay}</span>
+                </a>
               </li>
-              <li className="text-xs text-on-dark-muted">{OFFER_BUSINESS.legal.address}</li>
+              <li className="text-xs text-on-dark-muted">
+                {OFFER_BUSINESS.legal.owner} · {OFFER_BUSINESS.legal.address}
+              </li>
             </ul>
           </div>
 
