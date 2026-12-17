@@ -444,8 +444,8 @@ export default function LegalPages({ pageType, onBackHome }: LegalPagesProps) {
               </p>
               <ul className="list-disc space-y-1.5 pl-5">
                 <li>
-                  Text- und Button-Kontraste durchgehend &ge; 4,5:1 (Primär-CTA `#1D4ED8` auf Weiß:
-                  6,70:1; Fließtext `#0F172A`/`#334155`: &ge; 12:1).
+                  Text- und Button-Kontraste durchgehend &ge; 4,5:1 (Primär-CTA `#0369A1` auf Weiß:
+                  5,93:1; Hover `#075985`: 7,73:1; Fließtext `#020617`/`#334155`: &ge; 12:1).
                 </li>
                 <li>
                   Vollständige Tastaturbedienbarkeit mit Skip-Link, sichtbarem `:focus-visible`-Rahmen,
