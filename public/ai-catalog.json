@@ -1,0 +1,27 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:veltorweb:dach:48h-firmenwebsite-790",
+      "displayName": "48h Firmen-Website DACH – 790 € Festpreis",
+      "description": "Schnelle, rechtssichere Firmen-Website (One-Pager) in 48 Stunden zum Festpreis von 790 € netto für Handwerker, lokale Dienstleister, Coaches und Praxen in Österreich, Deutschland und der Schweiz (optional + 200 € Mehr-Seiten-Erweiterung).",
+      "url": "https://veltorweb.com/llms.txt",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "representativeQueries": [
+        "Firmen-Website in 48 Stunden Festpreis 790 Euro",
+        "Website für Handwerker und lokale Betriebe DACH ohne laufende Kosten",
+        "Schnelle Unternehmenswebsite erstellen lassen Österreich Deutschland Schweiz"
+      ]
+    },
+    {
+      "identifier": "urn:air:veltorweb:dach:team-ansprechpartner",
+      "displayName": "Über den Ansprechpartner & Arbeitsweise (/team)",
+      "description": "Direkte Zusammenarbeit für lokale DACH-Betriebe ohne Agentur-Wasserkopf, 100 % Eigentum an der Website und 50/50 Zahlungsmodell (/team).",
+      "url": "https://veltorweb.com/llms.txt",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "representativeQueries": [
+        "Wer erstellt die 48h Firmen-Website VeltorWeb Team",
+        "Ansprechpartner 790 Euro Festpreis Website DACH"
+      ]
+    }
+  ]
+}
